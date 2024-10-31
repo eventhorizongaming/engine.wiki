@@ -1,2 +1,2 @@
 [Home](/)
-[Documentation](/documentation)
+[Documentation](./documentation)
